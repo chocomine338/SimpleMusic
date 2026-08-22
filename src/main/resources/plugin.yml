@@ -1,0 +1,10 @@
+name: SimpleMusic
+version: 1.0
+main: com.qelmy.simplemusic.SimpleMusic
+api-version: '1.21'
+depend: [voicechat]
+commands:
+  music:
+    description: Привязать музыку к пластинке
+    permission: simplemusic.use
+    usage: /music set <ссылка>
